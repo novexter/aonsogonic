@@ -1,6 +1,5 @@
 {
   "sidebar": {
-    "radios": "Radios",
     "home": "Startseite",
     "search": "Suche…",
     "miniSearch": "Suchen",
@@ -244,58 +243,6 @@
       "connecting": "Verbindung wird hergestellt…"
     }
   },
-  "radios": {
-    "form": {
-      "create": {
-        "title": "Radio hinzufügen",
-        "button": "Speichern",
-        "toast": {
-          "success": "Radio erfolgreich erstellt!",
-          "error": "Radio konnte nicht erstellt werden!"
-        }
-      },
-      "edit": {
-        "title": "Radio bearbeiten",
-        "button": "Aktualisieren",
-        "toast": {
-          "success": "Radio erfolgreich aktualisiert!",
-          "error": "Radio konnte nicht aktualisiert werden!"
-        }
-      },
-      "delete": {
-        "title": "Möchten Sie diese Radiostation wirklich löschen?",
-        "description": "Diese Aktion kann nicht rückgängig gemacht werden.",
-        "toast": {
-          "success": "Radio erfolgreich entfernt!",
-          "error": "Radio konnte nicht entfernt werden!"
-        }
-      },
-      "validations": {
-        "name": "Der Name des Radios muss mindestens 3 Zeichen lang sein.",
-        "url": "Bitte geben Sie eine gültige URL ein.",
-        "homepageUrlLength": "Die Homepage-URL muss mindestens 10 Zeichen lang sein",
-        "streamUrlLength": "Die Stream-URL muss mindestens 10 Zeichen lang sein"
-      }
-    },
-    "label": "Radio",
-    "table": {
-      "actions": {
-        "edit": "Radio bearbeiten",
-        "delete": "Radio löschen"
-      },
-      "playTooltip": "{{name}} Radio abspielen",
-      "name": "Name",
-      "homepage": "Homepage-URL",
-      "stream": "Stream-URL",
-      "pauseTooltip": "{{name}} Radio pausieren"
-    },
-    "addRadio": "Radio hinzufügen",
-    "empty": {
-      "title": "Sie haben keine Radios!",
-      "info": "Klicken Sie, um Ihre erste Radiostation hinzuzufügen."
-    },
-    "error": "Abspielen des Radios fehlgeschlagen, überprüfen Sie die Stream-URL!"
-  },
   "dayjs": {
     "relativeTime": {
       "dd": "%d Tagen",
@@ -357,8 +304,8 @@
   "artist": {
     "headline": "Künstler",
     "buttons": {
-      "play": "{{artist}} Radio abspielen",
-      "shuffle": "{{artist}} Radio im Zufallsmodus abspielen",
+      "play": "Songs von {{artist}} abspielen",
+      "shuffle": "Songs von {{artist}} im Zufallsmodus abspielen",
       "options": "Weitere Optionen für {{artist}}"
     },
     "info": {
@@ -395,7 +342,6 @@
   },
   "player": {
     "noSongPlaying": "Kein Lied wird abgespielt",
-    "noRadioPlaying": "Kein Radio wird abgespielt",
     "tooltips": {
       "shuffle": {
         "enable": "Zufallswiedergabe aktivieren",

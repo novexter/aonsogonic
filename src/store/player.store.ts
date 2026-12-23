@@ -43,7 +43,6 @@ export const usePlayerStore = createWithEqualityFn<IPlayerContext>()(
             currentSong: {} as ISong,
             currentList: [],
             currentSongIndex: 0,
-            radioList: [],
             podcastList: [],
             podcastListProgresses: [],
           },
@@ -220,7 +219,6 @@ export const usePlayerStore = createWithEqualityFn<IPlayerContext>()(
                 state.songlist.originalList = songlist
                 state.songlist.originalSongIndex = index
                 state.playerState.mediaType = 'song'
-                state.songlist.radioList = []
                 state.songlist.podcastList = []
               })
 
@@ -272,8 +270,7 @@ export const usePlayerStore = createWithEqualityFn<IPlayerContext>()(
                   state.songlist.currentSongIndex = 0
                   state.playerState.isShuffleActive = false
                   state.playerState.isPlaying = true
-                  state.songlist.radioList = []
-                  state.songlist.podcastList = []
+                    state.songlist.podcastList = []
                   state.playerState.playbackContext.source = null
                 })
               }
@@ -340,29 +337,6 @@ export const usePlayerStore = createWithEqualityFn<IPlayerContext>()(
               if (!isPlaying) {
                 get().actions.setPlayingState(true)
               }
-            },
-            setPlayRadio: (list, index) => {
-              const { mediaType } = get().playerState
-              const { radioList, currentSongIndex } = get().songlist
-
-              if (
-                mediaType === 'radio' &&
-                radioList.length > 0 &&
-                list[index].id === radioList[currentSongIndex].id
-              ) {
-                set((state) => {
-                  state.playerState.isPlaying = true
-                })
-                return
-              }
-
-              get().actions.clearPlayerState()
-              set((state) => {
-                state.playerState.mediaType = 'radio'
-                state.songlist.radioList = list
-                state.songlist.currentSongIndex = index
-                state.playerState.isPlaying = true
-              })
             },
             setPlayPodcast: (list, index, progress) => {
               const { mediaType } = get().playerState
@@ -569,7 +543,6 @@ export const usePlayerStore = createWithEqualityFn<IPlayerContext>()(
                 state.songlist.shuffledList = []
                 state.songlist.currentList = []
                 state.songlist.currentSong = {} as ISong
-                state.songlist.radioList = []
                 state.songlist.podcastList = []
                 state.songlist.podcastListProgresses = []
                 state.songlist.originalSongIndex = 0
@@ -627,16 +600,13 @@ export const usePlayerStore = createWithEqualityFn<IPlayerContext>()(
             },
             hasNextSong: () => {
               const { mediaType } = get().playerState
-              const { currentList, currentSongIndex, radioList, podcastList } =
+              const { currentList, currentSongIndex, podcastList } =
                 get().songlist
 
               const nextIndex = currentSongIndex + 1
 
               if (mediaType === 'song') {
                 return nextIndex < currentList.length
-              }
-              if (mediaType === 'radio') {
-                return nextIndex < radioList.length
               }
               if (mediaType === 'podcast') {
                 return nextIndex < podcastList.length
@@ -1009,7 +979,7 @@ usePlayerStore.subscribe(
   () => {
     const playerStore = usePlayerStore.getState()
     const { mediaType } = playerStore.playerState
-    if (mediaType === 'radio' || mediaType === 'podcast') return
+    if (mediaType === 'podcast') return
 
     playerStore.actions.checkIsSongStarred()
     playerStore.actions.setCurrentSong()
@@ -1035,7 +1005,6 @@ usePlayerStore.subscribe(
 usePlayerStore.subscribe(
   ({ songlist }) => [
     songlist.currentList,
-    songlist.radioList,
     songlist.podcastList,
     songlist.currentSongIndex,
   ],
@@ -1129,18 +1098,17 @@ function updateDesktopState() {
   if (!isDesktop()) return
 
   const { isPlaying, hasPrev, hasNext } = usePlayerStore.getState().playerState
-  const { currentList, podcastList, radioList } =
+  const { currentList, podcastList } =
     usePlayerStore.getState().songlist
 
   const hasSongs = currentList.length >= 1
   const hasPodcasts = podcastList.length >= 1
-  const hasRadios = radioList.length >= 1
 
   window.api.updatePlayerState({
     isPlaying,
     hasPrevious: hasPrev,
     hasNext,
-    hasSonglist: hasSongs || hasPodcasts || hasRadios,
+    hasSonglist: hasSongs || hasPodcasts,
   })
 }
 
@@ -1170,7 +1138,6 @@ export const usePlayerSonglist = () =>
       currentSong,
       currentSongIndex,
       podcastList,
-      radioList,
     } = state.songlist
 
     return {
@@ -1178,7 +1145,6 @@ export const usePlayerSonglist = () =>
       currentSong,
       currentSongIndex,
       podcastList,
-      radioList,
     }
   })
 
@@ -1231,12 +1197,10 @@ export const usePlayerSettings = () => usePlayerStore((state) => state.settings)
 export const usePlayerMediaType = () => {
   const mediaType = usePlayerStore((state) => state.playerState.mediaType)
   const isSong = mediaType === 'song'
-  const isRadio = mediaType === 'radio'
   const isPodcast = mediaType === 'podcast'
 
   return {
     isSong,
-    isRadio,
     isPodcast,
   }
 }

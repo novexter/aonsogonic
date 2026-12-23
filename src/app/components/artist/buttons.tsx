@@ -54,7 +54,7 @@ export function ArtistButtons({
     })
   }
 
-  async function playArtistRadio(shuffle = false) {
+  async function playArtistSongs(shuffle = false) {
     const songList = await getArtistAllSongs(artist?.name || '')
 
     if (songList) {
@@ -70,7 +70,7 @@ export function ArtistButtons({
     if (isArtistActive) {
       togglePlayPause()
     } else {
-      playArtistRadio()
+      playArtistSongs()
     }
   }
 
@@ -78,7 +78,7 @@ export function ArtistButtons({
     if (isArtistActive) {
       toggleShuffle()
     } else {
-      playArtistRadio(true)
+      playArtistSongs(true)
     }
   }
 

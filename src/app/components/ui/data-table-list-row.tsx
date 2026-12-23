@@ -15,7 +15,7 @@ interface TableRowProps<TData> {
   handleRowDbClick: (e: MouseEvent<HTMLDivElement>, row: Row<TData>) => void
   handleRowTap: (e: TouchEvent<HTMLDivElement>, row: Row<TData>) => void
   getContextMenuOptions: (row: Row<TData>) => JSX.Element | undefined
-  dataType?: 'song' | 'artist' | 'playlist' | 'radio'
+  dataType?: 'song' | 'artist' | 'playlist'
   pageType?: 'general' | 'queue'
 }
 

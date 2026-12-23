@@ -18,7 +18,6 @@ export function NavLibrary() {
   const hideGenresSection = useAppStore().pages.hideGenresSection
   const hideFavoritesSection = useAppStore().pages.hideFavoritesSection
   const hidePlaylistsSection = useAppStore().pages.hidePlaylistsSection
-  const hideRadiosSection = useAppStore().pages.hideRadiosSection
   const isPodcastsActive = useAppStore().podcasts.active
 
   const isAllSectionsHidden = useAppStore().pages.isAllSectionsHidden()
@@ -40,7 +39,6 @@ export function NavLibrary() {
             return null
           if (hidePlaylistsSection && item.id === SidebarItems.Playlists)
             return null
-          if (hideRadiosSection && item.id === SidebarItems.Radios) return null
           if (!isPodcastsActive && item.id === SidebarItems.Podcasts)
             return null
 

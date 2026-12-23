@@ -16,7 +16,6 @@
     "emptyPlaylist": "Zatím nebyly vytvořeny žádné playlisty",
     "podcasts": "Podcasty",
     "miniSearch": "Hledat",
-    "radios": "Rádiové stanice",
     "artists": "Umělci",
     "genres": "Žánry"
   },
@@ -254,8 +253,7 @@
       "previous": "Předchozí",
       "next": "Další"
     },
-    "noSongPlaying": "Nepřehrává se žádná skladba",
-    "noRadioPlaying": "Nepřehrává se žádné rádio"
+    "noSongPlaying": "Nepřehrává se žádná skladba"
   },
   "options": {
     "play": "Přehrát",
@@ -277,58 +275,6 @@
     },
     "download": "Stáhnout",
     "markAsPlayed": "Označit jako přehrané"
-  },
-  "radios": {
-    "addRadio": "Přidat rádio",
-    "table": {
-      "stream": "URL streamu",
-      "actions": {
-        "delete": "Smazat rádio",
-        "edit": "Upravit rádio"
-      },
-      "playTooltip": "Přehrát rádio {{name}}",
-      "pauseTooltip": "Pozastavit rádio {{name}}",
-      "name": "Název",
-      "homepage": "URL domovské stránky"
-    },
-    "empty": {
-      "title": "Nemáš tu žádné rádiové stanice!",
-      "info": "Klikni pro přidání tvé první rádiové stanice."
-    },
-    "label": "Rádio",
-    "form": {
-      "create": {
-        "title": "Přidat rádio",
-        "toast": {
-          "error": "Vytváření rádia selhalo!",
-          "success": "Rádio bylo úspěšně vytvořeno!"
-        },
-        "button": "Uložit"
-      },
-      "edit": {
-        "title": "Upravit Rádio",
-        "button": "Aktualizovat",
-        "toast": {
-          "success": "Rádio bylo úspěšně aktualizováno!",
-          "error": "Aktualizace rádia selhala!"
-        }
-      },
-      "delete": {
-        "description": "Tuto akci nelze vrátit zpět.",
-        "toast": {
-          "success": "Rádio bylo úspěšně odstraněno!",
-          "error": "Odstranění rádia selhalo!"
-        },
-        "title": "Jsi si jistý, že chceš tuto rádiovou stanici smazat?"
-      },
-      "validations": {
-        "name": "Název rádia musí obsahovat alespoň 3 znaky.",
-        "url": "Zadej prosím platnou URL.",
-        "homepageUrlLength": "URL domovské stránky musí obsahovat alespoň 10 znaků",
-        "streamUrlLength": "URL streamu musí obsahovat alespoň 10 znaků"
-      }
-    },
-    "error": "Rádio nelze přehrát, zkontroluj si URL streamu!"
   },
   "fullscreen": {
     "noLyrics": "Nebyly nalezeny žádné texty",

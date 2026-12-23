@@ -15,7 +15,6 @@
     "albums": "Álbumes",
     "favorites": "Favoritos",
     "playlists": "Listas de reproducción",
-    "radios": "Radios",
     "emptyPlaylist": "Aún no se han creado listas de reproducción",
     "podcasts": "Podcasts",
     "genres": "Géneros"
@@ -209,8 +208,8 @@
     "headline": "Artista",
     "buttons": {
       "options": "Más opciones para {{artist}}",
-      "shuffle": "Reproducir radio de {{artist}} en modo aleatorio",
-      "play": "Reproducir radio de {{artist}}"
+      "shuffle": "Reproducir canciones de {{artist}} en modo aleatorio",
+      "play": "Reproducir canciones de {{artist}}"
     },
     "info": {
       "albumsCount_one": "{{count}} álbum",
@@ -363,8 +362,7 @@
         "open": "Abrir mini reproductor",
         "close": "Cerrar mini reproductor"
       }
-    },
-    "noRadioPlaying": "No se reproduce ninguna radio"
+    }
   },
   "options": {
     "play": "Reproducir",
@@ -386,58 +384,6 @@
       "podcast": "Ir al podcast"
     },
     "markAsPlayed": "Marcar como reproducido"
-  },
-  "radios": {
-    "label": "Radio",
-    "addRadio": "Añadir radio",
-    "table": {
-      "name": "Nombre",
-      "stream": "Dirección URL de retransmisión",
-      "actions": {
-        "edit": "Editar radio",
-        "delete": "Eliminar radio"
-      },
-      "playTooltip": "Reproducir radio {{name}}",
-      "homepage": "Dirección URL de la página de inicio",
-      "pauseTooltip": "Pausar radio {{name}}"
-    },
-    "empty": {
-      "info": "Haga clic para añadir su primera emisora de radio.",
-      "title": "¡No tienes ninguna radio!"
-    },
-    "form": {
-      "create": {
-        "title": "Añadir radio",
-        "button": "Guardar",
-        "toast": {
-          "success": "¡Radio añadida con éxito!",
-          "error": "¡Error al crear una radio!"
-        }
-      },
-      "edit": {
-        "button": "Actualizar",
-        "title": "Editar Radio",
-        "toast": {
-          "success": "¡Radio actualizada con éxito!",
-          "error": "¡Error al actualizar la radio!"
-        }
-      },
-      "delete": {
-        "title": "¿Seguro que quiere eliminar esta emisora de radio?",
-        "description": "Esta acción no se puede deshacer.",
-        "toast": {
-          "error": "¡Errro al eliminar la radio!",
-          "success": "¡Radio eliminada con éxito!"
-        }
-      },
-      "validations": {
-        "name": "El nombre de la radio debe tener al menos 3 caracteres.",
-        "homepageUrlLength": "La dirección URL de la página de inicio debe tener al menos 10 caracteres",
-        "streamUrlLength": "La dirección URL de retransmisión debe tener al menos 10 caracteres",
-        "url": "Por favor, proporcione una dirección URL válida."
-      }
-    },
-    "error": "No se puede reproducir la radio, ¡verifique la URL de la transmisión!"
   },
   "time": {
     "days_one": "{{days}} día",

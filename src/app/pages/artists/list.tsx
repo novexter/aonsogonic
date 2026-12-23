@@ -41,7 +41,7 @@ export default function ArtistsList() {
     queryFn: subsonic.artists.getAll,
   })
 
-  async function handlePlayArtistRadio(artist: ISimilarArtist) {
+  async function handlePlayArtistSongs(artist: ISimilarArtist) {
     const songList = await getArtistAllSongs(artist.name)
 
     if (songList)
@@ -74,7 +74,7 @@ export default function ArtistsList() {
             showPagination={true}
             showSearch={true}
             searchColumn="name"
-            handlePlaySong={(row) => handlePlayArtistRadio(row.original)}
+            handlePlaySong={(row) => handlePlayArtistSongs(row.original)}
             allowRowSelection={false}
             dataType="artist"
           />

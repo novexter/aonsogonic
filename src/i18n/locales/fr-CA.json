@@ -77,8 +77,8 @@
     "recentAlbums": "Albums récents",
     "headline": "Artiste",
     "buttons": {
-      "play": "Écouter la radio de {{artist}}",
-      "shuffle": "Écouter la radio de {{artist}} en aléatoire",
+      "play": "Écouter les titres de {{artist}}",
+      "shuffle": "Écouter les titres de {{artist}} en aléatoire",
       "options": "Plus d'options pour {{artist}}"
     },
     "relatedArtists": "Artistes similaires",
@@ -198,60 +198,7 @@
       "next": "Suivant",
       "dislike": "Enlever {{song}} de {{artist}} des favoris"
     },
-    "noSongPlaying": "Pas de lecture en cours",
-    "noRadioPlaying": "Aucune radio en cours"
-  },
-  "radios": {
-    "form": {
-      "create": {
-        "toast": {
-          "success": "Radio ajoutée avec succès!",
-          "error": "Impossible d'ajouter la radio!"
-        },
-        "title": "Ajouter une radio",
-        "button": "Sauvegarder"
-      },
-      "edit": {
-        "title": "Modifier la radio",
-        "button": "Mettre à jour",
-        "toast": {
-          "error": "Impossible de mettre à jour la radio!",
-          "success": "Radio modifiée avec succès!"
-        }
-      },
-      "delete": {
-        "description": "Cette action est irréversible.",
-        "title": "Êtes-vous sûr⋅e de vouloir supprimer cette station de radio?",
-        "toast": {
-          "success": "Radio supprimée avec succès!",
-          "error": "Impossible de supprimer la radio!"
-        }
-      },
-      "validations": {
-        "name": "Le nom de la radio doit comporter au moins 3 caractères.",
-        "url": "Veuillez fournir une URL valide.",
-        "homepageUrlLength": "L'URL de la page d'accueil doit comporter au moins 10 caractères",
-        "streamUrlLength": "L'URL du flux doit comporter au moins 10 caractères"
-      }
-    },
-    "empty": {
-      "title": "Vous n'avez aucune radio!",
-      "info": "Cliquez pour ajouter votre première station de radio."
-    },
-    "table": {
-      "homepage": "URL de la page d'accueil",
-      "stream": "URL du flux",
-      "actions": {
-        "edit": "Modifier la radio",
-        "delete": "Supprimer la radio"
-      },
-      "playTooltip": "Écouter la radio {{name}}",
-      "pauseTooltip": "Mettre la radio {{name}} en pause",
-      "name": "Nom"
-    },
-    "error": "Impossible d'écouter cette Radio, vérifier l'URL de diffusion!",
-    "label": "Radio",
-    "addRadio": "Ajouter une radio"
+    "noSongPlaying": "Pas de lecture en cours"
   },
   "options": {
     "playlist": {
@@ -513,7 +460,6 @@
     "songs": "Titres",
     "albums": "Albums",
     "playlists": "Listes de lecture",
-    "radios": "Radios",
     "podcasts": "Balados",
     "emptyPlaylist": "Aucune liste de lecture créée",
     "home": "Accueil",

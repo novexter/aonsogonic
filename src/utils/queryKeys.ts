@@ -35,10 +35,6 @@ const song = {
   lyrics: 'get-lyrics',
 }
 
-const radio = {
-  all: 'get-all-radios',
-}
-
 const search = 'search-key'
 
 const genre = {
@@ -68,7 +64,6 @@ export const queryKeys = {
   favorites,
   playlist,
   song,
-  radio,
   search,
   genre,
   update,

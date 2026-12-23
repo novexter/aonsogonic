@@ -15,7 +15,6 @@
     "albums": "Albums",
     "favorites": "Favorites",
     "playlists": "Playlists",
-    "radios": "Radios",
     "podcasts": "Podcasts",
     "genres": "Genres",
     "emptyPlaylist": "No playlists created yet"
@@ -213,8 +212,8 @@
   "artist": {
     "headline": "Artist",
     "buttons": {
-      "play": "Play {{artist}} radio",
-      "shuffle": "Play {{artist}} radio in shuffle mode",
+      "play": "Play {{artist}} songs",
+      "shuffle": "Shuffle {{artist}} songs",
       "options": "More options for {{artist}}"
     },
     "info": {
@@ -421,7 +420,6 @@
   },
   "player": {
     "noSongPlaying": "No song playing",
-    "noRadioPlaying": "No radio playing",
     "tooltips": {
       "shuffle": {
         "enable": "Enable shuffle",
@@ -469,58 +467,6 @@
     "goto": {
       "episode": "Go to episode",
       "podcast": "Go to podcast"
-    }
-  },
-  "radios": {
-    "label": "Radio",
-    "addRadio": "Add Radio",
-    "table": {
-      "name": "Name",
-      "homepage": "Homepage URL",
-      "stream": "Stream URL",
-      "actions": {
-        "edit": "Edit radio",
-        "delete": "Delete radio"
-      },
-      "playTooltip": "Play {{name}} radio",
-      "pauseTooltip": "Pause {{name}} radio"
-    },
-    "empty": {
-      "title": "You have no radios!",
-      "info": "Click to add your first radio station."
-    },
-    "error": "Unable to play the Radio, check the Stream URL!",
-    "form": {
-      "create": {
-        "title": "Add Radio",
-        "button": "Save",
-        "toast": {
-          "success": "Radio created successfully!",
-          "error": "Failed to create radio!"
-        }
-      },
-      "edit": {
-        "title": "Edit Radio",
-        "button": "Update",
-        "toast": {
-          "success": "Radio updated successfully!",
-          "error": "Failed to update radio!"
-        }
-      },
-      "delete": {
-        "title": "Are you sure you want to delete this radio station?",
-        "description": "This action cannot be undone.",
-        "toast": {
-          "success": "Radio removed successfully!",
-          "error": "Failed to remove radio!"
-        }
-      },
-      "validations": {
-        "name": "Radio name must be at least 3 characters.",
-        "url": "Please provide a valid URL.",
-        "homepageUrlLength": "Homepage URL must be at least 10 characters",
-        "streamUrlLength": "Stream URL must be at least 10 characters"
-      }
     }
   },
   "time": {

@@ -24,7 +24,7 @@ export function ArtistStickyHeader({ artist }: ArtistStickyHeaderProps) {
   const { isArtistActive, isArtistPlaying } = useIsArtistPlaying(artist.id)
   const { setSongList, togglePlayPause } = usePlayerActions()
 
-  async function playArtistRadio() {
+  async function playArtistSongs() {
     const songList = await getArtistAllSongs(artist.name)
 
     if (songList) {
@@ -40,7 +40,7 @@ export function ArtistStickyHeader({ artist }: ArtistStickyHeaderProps) {
     if (isArtistActive) {
       togglePlayPause()
     } else {
-      playArtistRadio()
+      playArtistSongs()
     }
   }
 

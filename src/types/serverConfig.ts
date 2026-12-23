@@ -31,8 +31,6 @@ interface IAppPages {
   setHideFavoritesSection: (value: boolean) => void
   hidePlaylistsSection: boolean
   setHidePlaylistsSection: (value: boolean) => void
-  hideRadiosSection: boolean
-  setHideRadiosSection: (value: boolean) => void
   artistsPageViewType: PageViewType
   setArtistsPageViewType: (type: PageViewType) => void
   imagesCacheLayerEnabled: boolean

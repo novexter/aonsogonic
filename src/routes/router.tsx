@@ -36,7 +36,6 @@ const Favorites = lazy(() => import('@/app/pages/favorites/songlist'))
 const Login = lazy(() => import('@/app/pages/login'))
 const PlaylistsPage = lazy(() => import('@/app/pages/playlists/list'))
 const Playlist = lazy(() => import('@/app/pages/playlists/playlist'))
-const Radios = lazy(() => import('@/app/pages/radios/radios-list'))
 const SongList = lazy(() => import('@/app/pages/songs/songlist'))
 const Home = lazy(() => import('@/app/pages/home'))
 const GenresList = lazy(() => import('@/app/pages/genres/list'))
@@ -113,16 +112,6 @@ export const router = createHashRouter([
         element: (
           <Suspense fallback={<SongListFallback />}>
             <PlaylistsPage />
-          </Suspense>
-        ),
-      },
-      {
-        id: 'radios',
-        path: ROUTES.LIBRARY.RADIOS,
-        errorElement: <ErrorPage />,
-        element: (
-          <Suspense fallback={<SongListFallback />}>
-            <Radios />
           </Suspense>
         ),
       },

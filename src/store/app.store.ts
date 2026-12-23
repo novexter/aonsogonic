@@ -28,7 +28,6 @@ const {
   HIDE_GENRES_SECTION,
   HIDE_FAVORITES_SECTION,
   HIDE_PLAYLISTS_SECTION,
-  HIDE_RADIOS_SECTION,
   SERVER_TYPE,
   IMAGE_CACHE_ENABLED,
 } = window
@@ -193,12 +192,6 @@ export const useAppStore = createWithEqualityFn<IAppContext>()(
                 state.pages.hidePlaylistsSection = value
               })
             },
-            hideRadiosSection: HIDE_RADIOS_SECTION ?? false,
-            setHideRadiosSection: (value) => {
-              set((state) => {
-                state.pages.hideRadiosSection = value
-              })
-            },
             artistsPageViewType: 'table',
             setArtistsPageViewType: (type) => {
               set((state) => {
@@ -231,7 +224,6 @@ export const useAppStore = createWithEqualityFn<IAppContext>()(
                 hideGenresSection,
                 hideFavoritesSection,
                 hidePlaylistsSection,
-                hideRadiosSection,
               } = get().pages
               const { active: isPodcastsActive } = get().podcasts
 
@@ -242,7 +234,6 @@ export const useAppStore = createWithEqualityFn<IAppContext>()(
                 hideGenresSection &&
                 hideFavoritesSection &&
                 hidePlaylistsSection &&
-                hideRadiosSection &&
                 !isPodcastsActive
               )
             },
@@ -385,7 +376,6 @@ export const useAppStore = createWithEqualityFn<IAppContext>()(
                   HIDE_FAVORITES_SECTION ?? false
                 state.pages.hidePlaylistsSection =
                   HIDE_PLAYLISTS_SECTION ?? false
-                state.pages.hideRadiosSection = HIDE_RADIOS_SECTION ?? false
                 state.pages.artistsPageViewType = 'table'
                 state.pages.homeAutoScrollEnabled = true
                 state.pages.homeLoopEnabled = true
@@ -419,7 +409,6 @@ export const useAppStore = createWithEqualityFn<IAppContext>()(
             let hideAlbumsSection = false
             let hideFavoritesSection = false
             let hidePlaylistsSection = false
-            let hideRadiosSection = false
             let enableImageCache = false
             let enableLyricsCache = true
             let enableMediaCache = true
@@ -432,7 +421,6 @@ export const useAppStore = createWithEqualityFn<IAppContext>()(
                 persisted.pages.hideFavoritesSection ?? false
               hidePlaylistsSection =
                 persisted.pages.hidePlaylistsSection ?? false
-              hideRadiosSection = persisted.pages.hideRadiosSection ?? false
               enableImageCache =
                 persisted.pages.imagesCacheLayerEnabled ?? false
               enableLyricsCache = persisted.pages.lyricsCacheEnabled ?? true
@@ -453,9 +441,6 @@ export const useAppStore = createWithEqualityFn<IAppContext>()(
             if (HIDE_FAVORITES_SECTION !== undefined) {
               hideFavoritesSection = HIDE_FAVORITES_SECTION
             }
-            if (HIDE_RADIOS_SECTION !== undefined) {
-              hideRadiosSection = HIDE_RADIOS_SECTION
-            }
             if (IMAGE_CACHE_ENABLED !== undefined) {
               enableImageCache = IMAGE_CACHE_ENABLED
             }
@@ -474,8 +459,7 @@ export const useAppStore = createWithEqualityFn<IAppContext>()(
                 },
                 pages: {
                   hidePlaylistsSection,
-                  hideRadiosSection,
-                  imagesCacheLayerEnabled: enableImageCache,
+                    imagesCacheLayerEnabled: enableImageCache,
                   lyricsCacheEnabled: enableLyricsCache,
                   mediaCacheEnabled: enableMediaCache,
                 },
@@ -498,7 +482,6 @@ export const useAppStore = createWithEqualityFn<IAppContext>()(
                 hideAlbumsSection,
                 hideFavoritesSection,
                 hidePlaylistsSection,
-                hideRadiosSection,
                 imagesCacheLayerEnabled: enableImageCache,
                 lyricsCacheEnabled: enableLyricsCache,
                 mediaCacheEnabled: enableMediaCache,

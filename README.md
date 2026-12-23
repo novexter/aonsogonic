@@ -58,7 +58,6 @@
 - **Podcast Support:** With [Aonsoku Podcasts](https://github.com/victoralvesf/aonsoku-podcasts) you can easily access, manage, and listen to your favorites podcasts directly within the app. Enjoy advanced search options, customizable filters and seamless listening synchronization to enhance your podcast experience. 
 - **Synchronized lyrics**: Aonsoku will automatically find a synced lyric from [LRCLIB](https://lrclib.net/) if none is provided by the server.
 - **Unsynchronized lyrics**: If your songs have embedded unsynchronized lyrics, Aonsoku is able to show them.
-- **Radio:** If your server supports it, listen to radio shows directly within Aonsoku.
 - **Scrobble:** Sync played songs with your server.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
@@ -152,7 +151,6 @@ Below is a table describing the environment variables that can be used in this p
 | `APP_PASSWORD`        |            | The password for automatic login.                                                                                 | ✅                           |
 | `APP_AUTH_TYPE`       | `token`    | Specifies the authentication method. </br> **Options:** `token` or `password`.                                    |                              |
 | `SERVER_TYPE`         | `subsonic` | Specifies the server name (important for some fixes). </br> **Options:** `subsonic`, `navidrome` or `lms`         |                              |
-| `HIDE_RADIOS_SECTION` | `false`    | Set to `true` to hide the radios page from the sidebar menu.                                                      |                              |
 | `APP_THEME`           | `dark`     | Specify the app theme. </br> **Possible values:** `light`, `dark`, `black`, `one-dark`, `night-owl-light`, `marmalade-beaver`, `noctis-lilac`, `material-theme`, `monokai-pro`, `github-dark`, `shades-of-purple`, `bearded-solarized`, `catppuccin-mocha`, `nuclear-dark`, `achiever`, `dracula`, `discord`, `tinacious-design`, `vue-dark`, `vim-dark-soft`. |                              |
 | `APP_HIDE_THEMES`     | `false`    | Set to `true` to hide the themes section so the user cannot change the theme.                                     |                              |
 | `IMAGE_CACHE_ENABLED` | `false`    | Set to `true` to enable the image cache.                                                                          |                              |

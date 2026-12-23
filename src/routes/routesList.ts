@@ -10,7 +10,6 @@ const LIBRARY = {
   PLAYLISTS: '/library/playlists',
   PODCASTS: '/library/podcasts',
   EPISODES: '/library/episodes',
-  RADIOS: '/library/radios',
   GENRES: '/library/genres',
 }
 

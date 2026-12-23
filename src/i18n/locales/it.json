@@ -6,7 +6,6 @@
     "about": "Più informazioni"
   },
   "sidebar": {
-    "radios": "Le radio",
     "home": "Home",
     "search": "Cerca…",
     "albums": "Album",
@@ -215,8 +214,8 @@
   "artist": {
     "headline": "Artista",
     "buttons": {
-      "play": "Riproduci la radio di {{artist}}",
-      "shuffle": "Riproduci la radio di {{artist}} casualmente",
+      "play": "Riproduci i brani di {{artist}}",
+      "shuffle": "Riproduci casualmente i brani di {{artist}}",
       "options": "Più opzioni per {{artist}}"
     },
     "info": {
@@ -426,7 +425,6 @@
   },
   "player": {
     "noSongPlaying": "Nessuna canzone in riproduzione",
-    "noRadioPlaying": "Nessuna radio in riproduzione",
     "tooltips": {
       "shuffle": {
         "enable": "Attiva riproduzione random",
@@ -474,58 +472,6 @@
     "goto": {
       "episode": "Vai all'episodio",
       "podcast": "Vai al podcast"
-    }
-  },
-  "radios": {
-    "label": "Radio",
-    "addRadio": "Aggiungi Radio",
-    "table": {
-      "name": "Nome",
-      "homepage": "URL Homepage",
-      "stream": "URL Stream",
-      "actions": {
-        "edit": "Modifica radio",
-        "delete": "Cancella radio"
-      },
-      "playTooltip": "Riproduci la radio {{name}}",
-      "pauseTooltip": "Interrompi la radio {{name}}"
-    },
-    "empty": {
-      "title": "Non hai nessuna radio!",
-      "info": "Clicca per aggiungere la tua stazione radio."
-    },
-    "error": "Impossibile riprodurre la radio, controlla l'URL dello stream!",
-    "form": {
-      "create": {
-        "title": "Aggiungi radio",
-        "button": "Salva",
-        "toast": {
-          "success": "Radio creata correttamente!",
-          "error": "Errore nella creazione della radio!"
-        }
-      },
-      "edit": {
-        "title": "Modifica Radio",
-        "button": "Aggiorna",
-        "toast": {
-          "success": "Radio aggiornata correttamente!",
-          "error": "Errore nell'aggiornamento della radio!"
-        }
-      },
-      "delete": {
-        "title": "Sei sicuro di voler eliminare questa radio?",
-        "description": "Questa azione non può essere annullata.",
-        "toast": {
-          "success": "Radio rimossa correttamente!",
-          "error": "Errore nella rimozione della radio!"
-        }
-      },
-      "validations": {
-        "name": "Il nome della radio deve contenere almeno 3 caratteri.",
-        "url": "Inserire un URL valido.",
-        "homepageUrlLength": "L'URL dell'homepage deve contenere almeno 10 caratteri",
-        "streamUrlLength": "L'URL dello stream deve contenere almeno 10 caratteri"
-      }
     }
   },
   "time": {

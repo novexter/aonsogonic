@@ -49,7 +49,7 @@ function ArtistResultItem({ artist, runCommand }: ArtistResultItemProps) {
   const { setSongList, togglePlayPause } = usePlayerActions()
   const { isArtistActive, isArtistPlaying } = useIsArtistPlaying(artist.id)
 
-  async function handlePlayArtistRadio() {
+  async function handlePlayArtistSongs() {
     if (isArtistActive) {
       togglePlayPause()
       return
@@ -80,7 +80,7 @@ function ArtistResultItem({ artist, runCommand }: ArtistResultItemProps) {
         artist={t('artist.info.albumsCount', {
           count: artist.albumCount,
         })}
-        onClick={handlePlayArtistRadio}
+        onClick={handlePlayArtistSongs}
         isPlaying={isArtistPlaying}
       />
     </CommandItem>

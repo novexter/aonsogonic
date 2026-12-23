@@ -26,18 +26,17 @@ export function TableLikeButton({
   const [isStarred, setIsStarred] = useState(starred)
   const { currentSong } = usePlayerSonglist()
   const isSongStarred = usePlayerSongStarred()
-  const { isRadio, isSong } = usePlayerMediaType()
+  const { isSong } = usePlayerMediaType()
   const { starCurrentSong, starSongInQueue } = usePlayerActions()
   const { refreshFavorites } = useRefreshFavorites()
 
   useEffect(() => {
     if (type === 'artist') return
-    if (isRadio) return
 
     const isSongPlaying = currentSong.id === entityId
 
     if (isSongPlaying) setIsStarred(isSongStarred)
-  }, [currentSong, entityId, isSongStarred, isRadio, type])
+  }, [currentSong, entityId, isSongStarred, type])
 
   async function handleStarred() {
     const state = !isStarred

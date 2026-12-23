@@ -1,6 +1,5 @@
 {
   "sidebar": {
-    "radios": "Radio",
     "artists": "Artister",
     "home": "Hem",
     "search": "Sök…",
@@ -189,9 +188,9 @@
   },
   "artist": {
     "buttons": {
-      "play": "Spela {{artist}} radio",
+      "play": "Spela {{artist}}",
       "options": "Mer inställningar för {{artist}}",
-      "shuffle": "Spela {{artist}} radio i shuffle-läge"
+      "shuffle": "Spela {{artist}} i blandat läge"
     },
     "info": {
       "albumsCount_one": "{{count}} album",
@@ -311,7 +310,6 @@
   },
   "player": {
     "noSongPlaying": "Ingen låt spelas",
-    "noRadioPlaying": "Ingen radio spelar",
     "tooltips": {
       "shuffle": {
         "enable": "Aktivera shuffle-läge",
@@ -345,58 +343,6 @@
       "removeSong": "Ta bort från spellista"
     },
     "info": "Få info"
-  },
-  "radios": {
-    "label": "Radio",
-    "addRadio": "Lägg in radio",
-    "table": {
-      "name": "Namn",
-      "homepage": "URL till hemsida",
-      "stream": "URL för stream",
-      "actions": {
-        "edit": "Ändra radio",
-        "delete": "Ta bort radio"
-      },
-      "playTooltip": "Spela {{name}} radio",
-      "pauseTooltip": "Pausa {{name}} radio"
-    },
-    "empty": {
-      "title": "Du har inga radion!",
-      "info": "Klicka för att lägga in din första radiostation."
-    },
-    "error": "Kan du inte spela upp radion, kontrollera Stream URL!",
-    "form": {
-      "create": {
-        "title": "Sätt in radio",
-        "button": "Spara",
-        "toast": {
-          "success": "Radio skapad framgångsrikt!",
-          "error": "Misslyckades med att skapa radio!"
-        }
-      },
-      "edit": {
-        "title": "Redigera radio",
-        "button": "Uppdatera",
-        "toast": {
-          "success": "Radio uppdaterad framgångsrikt!",
-          "error": "Misslyckades med att uppdaters radio!"
-        }
-      },
-      "delete": {
-        "title": "Är du säker på att du vill ta bort den här radiostationen?",
-        "description": "Denna åtgärd kan inte ångras.",
-        "toast": {
-          "success": "Radio borttagen framgångsrikt!",
-          "error": "Misslyckades med att ta bort radio!"
-        }
-      },
-      "validations": {
-        "name": "Radio namn måsta innehålla minst 3 tecken.",
-        "homepageUrlLength": "Hemsidans URL måste innehålla minst 10 tecken",
-        "streamUrlLength": "Stream URL måste innehålla minst 10 tecken",
-        "url": "Vänligen ge en giltig URL."
-      }
-    }
   },
   "time": {
     "days_one": "{{days}} dag",

@@ -15,7 +15,6 @@
     "albums": "Albumit",
     "favorites": "Suosikit",
     "playlists": "Soittolistat",
-    "radios": "Radiot",
     "podcasts": "Podcastit",
     "genres": "Tyylilajit",
     "emptyPlaylist": "Soittolistoja ei ole vielä luotu"
@@ -193,8 +192,8 @@
   "artist": {
     "headline": "Esiintyjä",
     "buttons": {
-      "play": "Toista esiintyjän {{artist}} radio",
-      "shuffle": "Toista esiintyjän {{artist}} radio sekoitustilassa",
+      "play": "Toista esiintyjän {{artist}} kappaleet",
+      "shuffle": "Toista esiintyjän {{artist}} kappaleet satunnaisesti",
       "options": "Enemmän valintoja esiintyjästä {{artist}}"
     },
     "info": {
@@ -400,7 +399,6 @@
   },
   "player": {
     "noSongPlaying": "Ei kappaleita toistossa",
-    "noRadioPlaying": "Ei radiota toistossa",
     "tooltips": {
       "shuffle": {
         "enable": "Kytke sekoitustila päälle",
@@ -448,58 +446,6 @@
     "goto": {
       "episode": "Mene jaksoon",
       "podcast": "Mene podcastiin"
-    }
-  },
-  "radios": {
-    "label": "Radio",
-    "addRadio": "Lisää radio",
-    "table": {
-      "name": "Nimi",
-      "homepage": "Kotisivun URL-osoite",
-      "stream": "Suoratoiston URL-osoite",
-      "actions": {
-        "edit": "Muokkaa radiota",
-        "delete": "Poista radio"
-      },
-      "playTooltip": "Toista radio {{name}}",
-      "pauseTooltip": "Tauota radio {{name}}"
-    },
-    "empty": {
-      "title": "Sinulla ei ole radioita!",
-      "info": "Lisää ensimmäinen radioasemasi."
-    },
-    "error": "Radion soittaminen ei onnistu, tarkista suoratoiston URL-osoite!",
-    "form": {
-      "create": {
-        "title": "Lisää radio",
-        "button": "Tallenna",
-        "toast": {
-          "success": "Radio luotu onnistuneesti!",
-          "error": "Radion luonti epäonnistui!"
-        }
-      },
-      "edit": {
-        "title": "Muokkaa radiota",
-        "button": "Päivitä",
-        "toast": {
-          "success": "Radio päivitetty onnistuneesti!",
-          "error": "Radion päivitys epäonnistui!"
-        }
-      },
-      "delete": {
-        "title": "Haluatko varmasti poistaa tämän radioaseman?",
-        "description": "Tätä toimintoa ei voi perua.",
-        "toast": {
-          "success": "Radio poistettu onnistuneesti!",
-          "error": "Radion poistaminen epäonnistui!"
-        }
-      },
-      "validations": {
-        "name": "Radion nimen on oltava vähintään 3 merkkiä pitkä.",
-        "url": "Syötä kelvollinen URL-osoite.",
-        "homepageUrlLength": "Kotisivun osoitteen on oltava vähintään 10 merkkiä pitkä",
-        "streamUrlLength": "Suoratoiston osoitteen on oltava vähintään 10 merkkiä pitkä"
-      }
     }
   },
   "time": {

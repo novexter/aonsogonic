@@ -19,7 +19,6 @@
       <li><em>Podcast Support:</em> With Aonsoku Podcasts you can easily access, manage, and listen to your favorites podcasts directly within the app. Enjoy advanced search options, customizable filters and seamless listening synchronization to enhance your podcast experience.</li>
       <li><em>Synchronized lyrics:</em> Aonsoku will automatically find a synced lyric from LRCLIB if none is provided by the server.</li>
       <li><em>Unsynchronized lyrics:</em> If your songs have embedded unsynchronized lyrics, Aonsoku is able to show them.</li>
-      <li><em>Radio:</em> If your server supports it, listen to radio shows directly within Aonsoku.</li>
       <li><em>Scrobble:</em> Sync played songs with your server.</li>
     </ul>
   </description>
@@ -58,7 +57,6 @@
           <li>Hide Features: Added new options in content settings to hide specific features across the whole app.</li>
           <li>KDE Window Controls: Added new window control icons for KDE.</li>
           <li>Local Cache Control: Added cache controls and a clear button to app content settings.</li>
-          <li>Radio Metadata: Added Icecast radio metadata support.</li>
           <li>Localization: Added support for Finnish, Swiss German, Hungarian, and Tamil. Also improved support for existing languages.</li>
           <li>New Themes: Added Everforest Dark, Vesper, Mirage, and Arduino Light themes.</li>
           <li>NixOS Support: Upgraded pnpm from v9 to v11, since pnpm 9 has reached end-of-life and was slated for removal from nixpkgs.</li>

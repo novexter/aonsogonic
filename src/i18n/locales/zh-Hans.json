@@ -11,7 +11,6 @@
     "artists": "艺术家",
     "songs": "歌曲",
     "playlists": "播放列表",
-    "radios": "电台",
     "emptyPlaylist": "还没有创建播放列表",
     "albums": "专辑",
     "favorites": "收藏夹",
@@ -316,7 +315,6 @@
     "inputPlaceholder": "搜索专辑、艺术家或者歌曲"
   },
   "player": {
-    "noRadioPlaying": "没有正在播放的电台",
     "tooltips": {
       "shuffle": {
         "enable": "开启随机播放",
@@ -366,58 +364,6 @@
       "podcast": "前往播客"
     },
     "markAsPlayed": "标记为已播放"
-  },
-  "radios": {
-    "label": "电台",
-    "addRadio": "添加电台",
-    "table": {
-      "name": "名称",
-      "homepage": "主页 URL",
-      "stream": "电台流 URL",
-      "pauseTooltip": "暂停 {{name}} 电台",
-      "actions": {
-        "edit": "编辑电台",
-        "delete": "删除电台"
-      },
-      "playTooltip": "播放 {{name}} 电台"
-    },
-    "form": {
-      "create": {
-        "title": "添加电台",
-        "toast": {
-          "success": "电台创建成功！",
-          "error": "电台创建失败！"
-        },
-        "button": "保存"
-      },
-      "edit": {
-        "title": "编辑电台",
-        "button": "更新",
-        "toast": {
-          "error": "电台更新失败！",
-          "success": "电台更新成功！"
-        }
-      },
-      "delete": {
-        "title": "你确定你要删除这个电台吗？",
-        "description": "这个操作不能被撤销。",
-        "toast": {
-          "success": "电台删除成功！",
-          "error": "电台删除失败！"
-        }
-      },
-      "validations": {
-        "url": "请提供一个有效的 URL。",
-        "homepageUrlLength": "主页 URL 必须至少有 10 个字符",
-        "streamUrlLength": "电台流 URL 必须至少有 10 个字符",
-        "name": "电台名称必须至少有 3 个字符。"
-      }
-    },
-    "empty": {
-      "title": "你还没有任何电台！",
-      "info": "点击添加你的第一个电台。"
-    },
-    "error": "无法播放电台，请检查电台流 URL！"
   },
   "time": {
     "seconds": "{{seconds}} 秒",

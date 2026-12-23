@@ -16,7 +16,7 @@ export function RelatedArtistCard({ artist }: RelatedArtistCardProps) {
   const { setSongList, togglePlayPause } = usePlayerActions()
   const { isArtistActive, isArtistPlaying } = useIsArtistPlaying(artist.id)
 
-  async function playArtistRadio(artist: ISimilarArtist) {
+  async function playArtistSongs(artist: ISimilarArtist) {
     const songList = await getArtistAllSongs(artist.name)
 
     if (!songList) return
@@ -32,7 +32,7 @@ export function RelatedArtistCard({ artist }: RelatedArtistCardProps) {
     if (isArtistActive) {
       togglePlayPause()
     } else {
-      playArtistRadio(artist)
+      playArtistSongs(artist)
     }
   }
 

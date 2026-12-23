@@ -127,7 +127,6 @@
   },
   "sidebar": {
     "playlists": "Listes de lecture",
-    "radios": "Radios",
     "search": "Recherche…",
     "home": "Accueil",
     "songs": "Titres",
@@ -273,8 +272,8 @@
     "relatedArtists": "Artistes similaires",
     "topSongs": "Populaire",
     "buttons": {
-      "play": "Écouter la radio de {{artist}}",
-      "shuffle": "Écouter la radio de {{artist}} en aléatoire",
+      "play": "Écouter les titres de {{artist}}",
+      "shuffle": "Écouter les titres de {{artist}} en aléatoire",
       "options": "Plus d'options pour {{artist}}"
     },
     "info": {
@@ -365,8 +364,7 @@
       },
       "rewind": "Revenir en arrière de {{amount}} secondes"
     },
-    "noSongPlaying": "Pas de lecture en cours",
-    "noRadioPlaying": "Aucune radio en cours"
+    "noSongPlaying": "Pas de lecture en cours"
   },
   "options": {
     "playlist": {
@@ -605,58 +603,6 @@
       "refresh": "Actualiser l'état",
       "startScan": "Scan rapide"
     }
-  },
-  "radios": {
-    "table": {
-      "actions": {
-        "delete": "Supprimer la radio",
-        "edit": "Modifier la radio"
-      },
-      "stream": "URL du flux",
-      "name": "Nom",
-      "homepage": "URL de la page d'accueil",
-      "playTooltip": "Écouter la radio {{name}}",
-      "pauseTooltip": "Mettre la radio {{name}} en pause"
-    },
-    "form": {
-      "create": {
-        "button": "Sauvegarder",
-        "title": "Ajouter une radio",
-        "toast": {
-          "success": "Radio ajoutée avec succès !",
-          "error": "Impossible d'ajouter la radio !"
-        }
-      },
-      "edit": {
-        "toast": {
-          "success": "Radio modifiée avec succès !",
-          "error": "Impossible de mettre à jour la radio !"
-        },
-        "title": "Modifier la radio",
-        "button": "Mettre à jour"
-      },
-      "delete": {
-        "description": "Cette action est irréversible.",
-        "toast": {
-          "success": "Radio supprimée avec succès !",
-          "error": "Impossible de supprimer la radio !"
-        },
-        "title": "Êtes-vous sûr⋅e de vouloir supprimer cette station de radio ?"
-      },
-      "validations": {
-        "url": "Veuillez fournir une URL valide.",
-        "homepageUrlLength": "L'URL de la page d'accueil doit comporter au moins 10 caractères",
-        "streamUrlLength": "L'URL du flux doit comporter au moins 10 caractères",
-        "name": "Le nom de la radio doit comporter au moins 3 caractères."
-      }
-    },
-    "label": "Radio",
-    "empty": {
-      "title": "Vous n'avez aucune radio !",
-      "info": "Cliquez pour ajouter votre première station de radio."
-    },
-    "error": "Impossible d'écouter cette Radio, vérifier l'URL de diffusion !",
-    "addRadio": "Ajouter une radio"
   },
   "time": {
     "seconds": "{{seconds}} s",

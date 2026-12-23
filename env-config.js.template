@@ -10,7 +10,6 @@ window.HIDE_ALBUMS_SECTION="${HIDE_ALBUMS_SECTION}" === "true";
 window.HIDE_GENRES_SECTION="${HIDE_GENRES_SECTION}" === "true";
 window.HIDE_FAVORITES_SECTION="${HIDE_FAVORITES_SECTION}" === "true";
 window.HIDE_PLAYLISTS_SECTION="${HIDE_PLAYLISTS_SECTION}" === "true";
-window.HIDE_RADIOS_SECTION="${HIDE_RADIOS_SECTION}" === "true";
 window.SERVER_TYPE="${SERVER_TYPE}" || undefined;
 window.APP_THEME="${APP_THEME}" || undefined;
 window.APP_HIDE_THEMES="${APP_HIDE_THEMES}" === "true";

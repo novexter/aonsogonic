@@ -208,7 +208,6 @@
     "library": "Biblioteka",
     "songs": "Utwory",
     "albums": "Albumy",
-    "radios": "Radia",
     "podcasts": "Podcasty",
     "miniSearch": "Wyszukiwanie",
     "artists": "Wykonawcy",
@@ -289,8 +288,8 @@
     "headline": "Wykonawca",
     "buttons": {
       "options": "Więcej opcji dla {{artist}}",
-      "shuffle": "Odtwarzaj radio {{artist}} w trybie losowym",
-      "play": "Odtwarzaj radio {{artist}}"
+      "shuffle": "Odtwarzaj utwory {{artist}} w trybie losowym",
+      "play": "Odtwarzaj utwory {{artist}}"
     },
     "info": {
       "albumsCount_one": "{{count}} album",
@@ -443,8 +442,7 @@
         "mute": "Wycisz",
         "unmute": "Wyłącz wyciszenie"
       }
-    },
-    "noRadioPlaying": "Żadne radio nie jest odtwarzane"
+    }
   },
   "options": {
     "play": "Odtwórz",
@@ -466,58 +464,6 @@
       "episode": "Przejdź do odcinka",
       "podcast": "Przejdź do podcastu"
     }
-  },
-  "radios": {
-    "table": {
-      "name": "Nazwa",
-      "stream": "URL Strumienia",
-      "actions": {
-        "delete": "Usuń radio",
-        "edit": "Edytuj radio"
-      },
-      "pauseTooltip": "Zatrzymaj radio {{name}}",
-      "homepage": "URL Strony internetowej",
-      "playTooltip": "Odtwórz radio {{name}}"
-    },
-    "empty": {
-      "title": "Nie masz stacji radiowych!",
-      "info": "Kliknij aby dodać swoją pierwszą stację radiową."
-    },
-    "error": "Nie można odtworzyć Radia, sprawdź adres URL Strumienia!",
-    "form": {
-      "create": {
-        "button": "Zapisz",
-        "toast": {
-          "error": "Nie udało się utworzyć radia!",
-          "success": "Radio utworzone pomyślnie!"
-        },
-        "title": "Dodaj Radio"
-      },
-      "edit": {
-        "title": "Edytuj Radio",
-        "button": "Zaktualizuj",
-        "toast": {
-          "success": "Radio uaktualnione pomyślnie!",
-          "error": "Nie udało się uaktualnić radia!"
-        }
-      },
-      "delete": {
-        "title": "Czy na pewno chcesz usunąć tę stację radiową?",
-        "description": "Tego działania nie można cofnąć.",
-        "toast": {
-          "success": "Radio usunięte pomyślnie!",
-          "error": "Nie udało się usunąć radia!"
-        }
-      },
-      "validations": {
-        "name": "Nazwa radia music mieć co najmniej 3 znaki.",
-        "homepageUrlLength": "Adres URL Strony musi mieć co najmniej 10 znaków",
-        "url": "Podaj poprawny adres URL.",
-        "streamUrlLength": "Adres URL Strumienia musi mieć co najmniej 10 znaków"
-      }
-    },
-    "addRadio": "Dodaj Radio",
-    "label": "Radio"
   },
   "time": {
     "days_one": "{{days}} dzień",

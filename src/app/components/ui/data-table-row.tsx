@@ -17,7 +17,7 @@ interface RowProps<TData> extends ComponentPropsWithoutRef<'div'> {
   isPrevRowSelected: (rowIndex: number) => boolean
   isNextRowSelected: (rowIndex: number) => boolean
   variant?: 'classic' | 'modern'
-  dataType?: 'song' | 'artist' | 'playlist' | 'radio' | 'genre'
+  dataType?: 'song' | 'artist' | 'playlist' | 'genre'
   clickable?: boolean
 }
 

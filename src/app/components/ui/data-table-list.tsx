@@ -58,7 +58,7 @@ interface DataTableProps<TData, TValue> {
   showHeader?: boolean
   allowRowSelection?: boolean
   showContextMenu?: boolean
-  dataType?: 'song' | 'artist' | 'playlist' | 'radio'
+  dataType?: 'song' | 'artist' | 'playlist'
   pageType?: 'general' | 'queue'
   fetchNextPage?: () => void
   hasNextPage?: boolean

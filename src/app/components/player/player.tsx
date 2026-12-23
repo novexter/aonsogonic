@@ -2,7 +2,6 @@ import { memo, useCallback, useEffect, useMemo, useRef } from 'react'
 import { getSongStreamUrl } from '@/api/httpClient'
 import { getProxyURL } from '@/api/podcastClient'
 import { MiniPlayerButton } from '@/app/components/mini-player/button'
-import { RadioInfo } from '@/app/components/player/radio-info'
 import { TrackInfo } from '@/app/components/player/track-info'
 import { podcasts } from '@/service/podcasts'
 import { useAppMediaCache, useAppStore } from '@/store/app.store'
@@ -35,7 +34,6 @@ import { PlayerQueueButton } from './queue-button'
 import { PlayerVolume } from './volume'
 
 const MemoTrackInfo = memo(TrackInfo)
-const MemoRadioInfo = memo(RadioInfo)
 const MemoPodcastInfo = memo(PodcastInfo)
 const MemoPlayerControls = memo(PlayerControls)
 const MemoPlayerProgress = memo(PlayerProgress)
@@ -51,7 +49,6 @@ const MemoMiniPlayerButton = memo(MiniPlayerButton)
 export function Player() {
   const hideFavoritesSection = useAppStore().pages.hideFavoritesSection
   const audioRef = useRef<HTMLAudioElement>(null)
-  const radioRef = useRef<HTMLAudioElement>(null)
   const podcastRef = useRef<HTMLAudioElement>(null)
   const {
     setAudioPlayerRef,
@@ -62,10 +59,10 @@ export function Player() {
     getCurrentProgress,
     getCurrentPodcastProgress,
   } = usePlayerActions()
-  const { currentList, currentSongIndex, radioList, podcastList } =
+  const { currentList, currentSongIndex, podcastList } =
     usePlayerSonglist()
   const isPlaying = usePlayerIsPlaying()
-  const { isSong, isRadio, isPodcast } = usePlayerMediaType()
+  const { isSong, isPodcast } = usePlayerMediaType()
   const loopState = usePlayerLoop()
   const audioPlayerRef = usePlayerRef()
   const currentPlaybackRate = usePlayerStore().playerState.currentPlaybackRate
@@ -73,7 +70,6 @@ export function Player() {
     useReplayGainState()
 
   const song = currentList[currentSongIndex]
-  const radio = radioList[currentSongIndex]
   const podcast = podcastList[currentSongIndex]
 
   const mediaCacheEnabled = useAppMediaCache()
@@ -93,11 +89,10 @@ export function Player() {
   }, [songId, song, mediaCacheEnabled])
 
   const getAudioRef = useCallback(() => {
-    if (isRadio) return radioRef
     if (isPodcast) return podcastRef
 
     return audioRef
-  }, [isPodcast, isRadio])
+  }, [isPodcast])
 
   // biome-ignore lint/correctness/useExhaustiveDependencies: audioRef needed
   useEffect(() => {
@@ -216,14 +211,12 @@ export function Player() {
         {/* Track Info */}
         <div className="flex items-center gap-2 w-full">
           {isSong && <MemoTrackInfo song={song} />}
-          {isRadio && <MemoRadioInfo radio={radio} />}
           {isPodcast && <MemoPodcastInfo podcast={podcast} />}
         </div>
         {/* Main Controls */}
         <div className="col-span-2 flex flex-col justify-center items-center px-4 gap-1">
           <MemoPlayerControls
             song={song}
-            radio={radio}
             podcast={podcast}
             audioRef={getAudioRef()}
           />
@@ -247,13 +240,13 @@ export function Player() {
               </>
             )}
             {isPodcast && <MemoPodcastPlaybackRate />}
-            {(isRadio || isPodcast) && (
-              <MemoPlayerClearQueueButton disabled={!radio && !podcast} />
+            {isPodcast && (
+              <MemoPlayerClearQueueButton disabled={!podcast} />
             )}
 
             <MemoPlayerVolume
               audioRef={getAudioRef()}
-              disabled={!song && !radio && !podcast}
+              disabled={!song && !podcast}
             />
 
             {isSong && <MemoPlayerExpandButton disabled={!song} />}
@@ -279,17 +272,6 @@ export function Player() {
         />
       )}
 
-      {isRadio && radio && (
-        <AudioPlayer
-          src={radio.streamUrl}
-          autoPlay={isPlaying}
-          audioRef={radioRef}
-          onPlay={() => setPlayingState(true)}
-          onPause={() => setPlayingState(false)}
-          onLoadStart={setupInitialVolume}
-          data-testid="player-radio-audio"
-        />
-      )}
 
       {isPodcast && podcast && (
         <AudioPlayer

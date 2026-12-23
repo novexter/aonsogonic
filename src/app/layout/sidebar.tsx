@@ -6,7 +6,6 @@ import {
   Mic2Icon,
   Music2Icon,
   PodcastIcon,
-  RadioIcon,
   TagsIcon,
 } from 'lucide-react'
 import { ElementType, memo } from 'react'
@@ -15,7 +14,6 @@ import { ROUTES } from '@/routes/routesList'
 const ListMusic = memo(ListMusicIcon)
 const Mic2 = memo(Mic2Icon)
 const Music2 = memo(Music2Icon)
-const Radio = memo(RadioIcon)
 const Home = memo(HomeIcon)
 const Library = memo(LibraryIcon)
 const Podcast = memo(PodcastIcon)
@@ -38,7 +36,6 @@ export enum SidebarItems {
   Favorites = 'favorites',
   Playlists = 'playlists',
   Podcasts = 'podcasts',
-  Radios = 'radios',
   PodcastAll = 'podcast-all',
   PodcastLatest = 'podcast-latest',
 }
@@ -94,12 +91,6 @@ export const libraryItems = [
     title: 'sidebar.podcasts',
     route: ROUTES.LIBRARY.PODCASTS,
     icon: Podcast,
-  },
-  {
-    id: SidebarItems.Radios,
-    title: 'sidebar.radios',
-    route: ROUTES.LIBRARY.RADIOS,
-    icon: Radio,
   },
 ]
 

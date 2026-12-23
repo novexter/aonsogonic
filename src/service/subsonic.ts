@@ -5,7 +5,6 @@ import { library } from './library'
 import { lyrics } from './lyrics'
 import { ping } from './ping'
 import { playlists } from './playlists'
-import { radios } from './radios'
 import { scrobble } from './scrobble'
 import { search } from './search'
 import { songs } from './songs'
@@ -18,7 +17,6 @@ export const subsonic = {
   library,
   ping,
   playlists,
-  radios,
   scrobble,
   search,
   songs,

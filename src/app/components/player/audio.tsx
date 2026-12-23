@@ -10,7 +10,6 @@ import { useTranslation } from 'react-i18next'
 import { toast } from 'react-toastify'
 import { useAudioContext } from '@/app/hooks/use-audio-context'
 import {
-  usePlayerActions,
   usePlayerIsPlaying,
   usePlayerMediaType,
   usePlayerVolume,
@@ -33,8 +32,7 @@ export function AudioPlayer({
   const { t } = useTranslation()
   const [previousGain, setPreviousGain] = useState(1)
   const { replayGainEnabled, replayGainError } = useReplayGainState()
-  const { isSong, isRadio, isPodcast } = usePlayerMediaType()
-  const { setPlayingState } = usePlayerActions()
+  const { isSong, isPodcast } = usePlayerMediaType()
   const { setReplayGainEnabled, setReplayGainError } = useReplayGainActions()
   const { volume } = usePlayerVolume()
   const isPlaying = usePlayerIsPlaying()
@@ -90,14 +88,6 @@ export function AudioPlayer({
     t,
   ])
 
-  const handleRadioError = useCallback(() => {
-    const audio = audioRef.current
-    if (!audio) return
-
-    toast.error(t('radios.error'))
-    setPlayingState(false)
-  }, [audioRef, setPlayingState, t])
-
   useEffect(() => {
     async function handleSong() {
       const audio = audioRef.current
@@ -118,27 +108,11 @@ export function AudioPlayer({
     if (isSong || isPodcast) handleSong()
   }, [audioRef, handleSongError, isPlaying, isSong, isPodcast, resumeContext])
 
-  useEffect(() => {
-    async function handleRadio() {
-      const audio = audioRef.current
-      if (!audio) return
-
-      if (isPlaying) {
-        audio.load()
-        await audio.play()
-      } else {
-        audio.pause()
-      }
-    }
-    if (isRadio) handleRadio()
-  }, [audioRef, isPlaying, isRadio])
-
   const handleError = useMemo(() => {
     if (isSong) return handleSongError
-    if (isRadio) return handleRadioError
 
     return undefined
-  }, [handleRadioError, handleSongError, isRadio, isSong])
+  }, [handleSongError, isSong])
 
   const crossOrigin = useMemo(() => {
     if (!isSong || replayGainError) return undefined

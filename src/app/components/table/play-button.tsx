@@ -7,7 +7,6 @@ import {
   usePlayerActions,
   usePlayerIsPlaying,
   usePlayerMediaType,
-  usePlayerSonglist,
 } from '@/store/player.store'
 
 interface PlaySongButtonProps {
@@ -22,9 +21,8 @@ export default function PlaySongButton({
   handlePlayButton,
 }: PlaySongButtonProps) {
   const { checkActiveSong, togglePlayPause } = usePlayerActions()
-  const { isSong, isRadio } = usePlayerMediaType()
+  const { isSong } = usePlayerMediaType()
   const isPlaying = usePlayerIsPlaying()
-  const { radioList, currentSongIndex } = usePlayerSonglist()
   const { isPlaylistActive } = useIsPlaylistPlaying(trackId)
   const { isArtistActive } = useIsArtistPlaying(trackId)
 
@@ -35,10 +33,6 @@ export default function PlaySongButton({
 
       return checkActiveSong(trackId)
     }
-    if (isRadio) {
-      return radioList[currentSongIndex].id === trackId
-    }
-
     return false
   }
 

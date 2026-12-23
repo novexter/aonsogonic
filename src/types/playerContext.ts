@@ -1,5 +1,4 @@
 import { EpisodeWithPodcast } from './responses/podcasts'
-import { Radio } from './responses/radios'
 import { ISong } from './responses/song'
 
 export enum LoopState {
@@ -15,7 +14,6 @@ export interface ISongList {
   currentSong: ISong
   originalList: ISong[]
   originalSongIndex: number
-  radioList: Radio[]
   podcastList: EpisodeWithPodcast[]
   podcastListProgresses: number[]
 }
@@ -45,7 +43,7 @@ export interface IPlayerState {
   isSongStarred: boolean
   volume: number
   currentDuration: number
-  mediaType: 'song' | 'radio' | 'podcast'
+  mediaType: 'song' | 'podcast'
   currentPlaybackRate: number
   audioPlayerRef: HTMLAudioElement | null
   mainDrawerState: boolean
@@ -187,7 +185,6 @@ export interface IPlayerActions {
   setVolume: (volume: number) => void
   handleVolumeWheel: (isScrollingDown: boolean) => void
   setCurrentDuration: (duration: number) => void
-  setPlayRadio: (list: Radio[], index: number) => void
   setAudioPlayerRef: (ref: HTMLAudioElement) => void
   setNextOnQueue: (songlist: ISong[]) => void
   setLastOnQueue: (songlist: ISong[]) => void

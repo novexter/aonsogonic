@@ -15,7 +15,6 @@
     "albums": "Albe",
     "favorites": "Favorite",
     "playlists": "Playlischte",
-    "radios": "Radios",
     "podcasts": "Podcasts",
     "genres": "Genres",
     "emptyPlaylist": "No kei Playlischte erstellt"
@@ -209,8 +208,8 @@
   "artist": {
     "headline": "Künstler",
     "buttons": {
-      "play": "{{artist}} Radio abspile",
-      "shuffle": "{{artist}} Radio zuefällig abspile",
+      "play": "Lieder vo {{artist}} abspile",
+      "shuffle": "Lieder vo {{artist}} zuefällig abspile",
       "options": "Meh Optione für {{artist}}"
     },
     "info": {
@@ -417,7 +416,6 @@
   },
   "player": {
     "noSongPlaying": "Es wird keis Lied abgspillt",
-    "noRadioPlaying": "Es wird keis Radio abgspillt",
     "tooltips": {
       "shuffle": {
         "enable": "Zuefallswidergob aktiviere",
@@ -465,58 +463,6 @@
     "goto": {
       "episode": "Zu de Episode goh",
       "podcast": "Zum Podcast goh"
-    }
-  },
-  "radios": {
-    "label": "Radio",
-    "addRadio": "Radio hinzuefüege",
-    "table": {
-      "name": "Name",
-      "homepage": "Startsiite URL",
-      "stream": "Stream URL",
-      "actions": {
-        "edit": "Radio bearbeite",
-        "delete": "Radio lösche"
-      },
-      "playTooltip": "{{name}} Radio abspille",
-      "pauseTooltip": "{{name}} Radio pausiere"
-    },
-    "empty": {
-      "title": "Du hesch kei Radios!",
-      "info": "Klicke zum dis erschte Radio hinzuezfüege."
-    },
-    "error": "s'Radio chan nöd abgspillt werde, überprüef d'Stream URL!",
-    "form": {
-      "create": {
-        "title": "Radio hinzuefüege",
-        "button": "Speichere",
-        "toast": {
-          "success": "Radio erfolgriich hinzuefüegt!",
-          "error": "Radio erstelle fehlgschlage!"
-        }
-      },
-      "edit": {
-        "title": "Radio bearbeite",
-        "button": "Aktualisiere",
-        "toast": {
-          "success": "Radio erfolgriich aktualisiert!",
-          "error": "Radio aktualisiere fehlgschlage!"
-        }
-      },
-      "delete": {
-        "title": "Bisch dir sicher das die Radiostation wotsch lösche?",
-        "description": "Die Aktion chan nöd rückgängig gmacht werde.",
-        "toast": {
-          "success": "Radio erfolgrich entfernt!",
-          "error": "Entferne vom Radio fehlgschlage!"
-        }
-      },
-      "validations": {
-        "name": "De Name vom Radio muess mindestens 3 Zeiche ha.",
-        "url": "Bitte e gültigi URL igeh.",
-        "homepageUrlLength": "Startsiite URL mues mindestens 10 Zeiche ha",
-        "streamUrlLength": "d'Stream URL mues mindestens 10 Zeiche ha"
-      }
     }
   },
   "time": {

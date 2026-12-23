@@ -33,7 +33,6 @@
     "songs": "곡",
     "albums": "앨범",
     "playlists": "재생목록",
-    "radios": "라디오",
     "podcasts": "팟캐스트",
     "emptyPlaylist": "생성된 재생목록 없음",
     "favorites": "즐겨찾기",
@@ -222,60 +221,7 @@
       "dislike": "{{artist}}의 {{song}} 좋아요 취소",
       "next": "다음"
     },
-    "noSongPlaying": "재생 중인 곡 없음",
-    "noRadioPlaying": "재생 중인 라디오 없음"
-  },
-  "radios": {
-    "form": {
-      "create": {
-        "button": "저장",
-        "title": "라디오 추가",
-        "toast": {
-          "success": "라디오가 생성되었습니다!",
-          "error": "라디오를 생성하지 못했습니다!"
-        }
-      },
-      "validations": {
-        "homepageUrlLength": "홈페이지 주소는 10글자 이상이어야 합니다",
-        "name": "최소 세 글자 이상의 이름을 입력하세요.",
-        "url": "유효한 주소를 입력하세요.",
-        "streamUrlLength": "스트림 주소는 최소 10글자여야 합니다"
-      },
-      "edit": {
-        "title": "라디오 편집",
-        "button": "업데이트",
-        "toast": {
-          "success": "라디오가 업데이트되었습니다!",
-          "error": "라디오를 업데이트하지 못했습니다!"
-        }
-      },
-      "delete": {
-        "title": "이 라디오 스테이션을 삭제할까요?",
-        "toast": {
-          "error": "라디오를 제거하지 못했습니다!",
-          "success": "라디오가 제거되었습니다!"
-        },
-        "description": "이 작업은 되돌릴 수 없습니다."
-      }
-    },
-    "table": {
-      "stream": "스트림 URL",
-      "name": "이름",
-      "homepage": "홈페이지 URL",
-      "actions": {
-        "delete": "라디오 삭제",
-        "edit": "라디오 편집"
-      },
-      "playTooltip": "라디오 {{name}} 재생",
-      "pauseTooltip": "라디오 {{name}} 일시정지"
-    },
-    "label": "라디오",
-    "addRadio": "라디오 추가",
-    "empty": {
-      "title": "라디오가 없습니다!",
-      "info": "클릭하여 첫 번째 라디오 스테이션을 추가하세요."
-    },
-    "error": "라디오를 재생할 수 없습니다. 스트림 주소를 확인하세요!"
+    "noSongPlaying": "재생 중인 곡 없음"
   },
   "command": {
     "noResults": "검색 결과 없음.",

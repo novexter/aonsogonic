@@ -232,8 +232,7 @@
         "unmute": "Com som"
       }
     },
-    "noSongPlaying": "Nenhuma música tocando",
-    "noRadioPlaying": "Nenhum rádio tocando"
+    "noSongPlaying": "Nenhuma música tocando"
   },
   "time": {
     "minutes": "{{minutes}}min",
@@ -587,7 +586,6 @@
     "albums": "Álbuns",
     "favorites": "Favoritos",
     "playlists": "Playlists",
-    "radios": "Rádios",
     "podcasts": "Podcasts",
     "emptyPlaylist": "Nenhuma playlist criada ainda",
     "genres": "Géneros"
@@ -670,58 +668,6 @@
     "goto": {
       "episode": "Ir para o episódio",
       "podcast": "Ir para o podcast"
-    }
-  },
-  "radios": {
-    "label": "Rádio",
-    "addRadio": "Adicionar Rádio",
-    "table": {
-      "name": "Nome",
-      "homepage": "URL da página inicial",
-      "stream": "URL de transmissão",
-      "actions": {
-        "edit": "Editar rádio",
-        "delete": "Apagar rádio"
-      },
-      "playTooltip": "Tocar rádio {{name}}",
-      "pauseTooltip": "Pausar rádio {{name}}"
-    },
-    "empty": {
-      "title": "Nenhuma rádio disponível!",
-      "info": "Ainda não configurou nenhuma rádio."
-    },
-    "error": "Não foi possível reproduzir a Rádio, verifique o URL de transmissão!",
-    "form": {
-      "create": {
-        "title": "Adicionar Rádio",
-        "button": "Gravar",
-        "toast": {
-          "success": "Rádio criado com sucesso!",
-          "error": "Falha ao criar este rádio!"
-        }
-      },
-      "edit": {
-        "title": "Editar Rádio",
-        "button": "Atualizar",
-        "toast": {
-          "success": "Rádio atualizado com sucesso!",
-          "error": "Falha ao atualizar este rádio!"
-        }
-      },
-      "delete": {
-        "title": "Tem certeza de que deseja apagar este rádio?",
-        "description": "Esta ação não poderá ser desfeita.",
-        "toast": {
-          "success": "Rádio removida com sucesso!",
-          "error": "Falha ao remover esta rádio!"
-        }
-      },
-      "validations": {
-        "name": "O nome do rádio deve conter pelo menos 3 caracteres.",
-        "url": "Por favor, forneça uma URL válida.",
-        "homepageUrlLength": "A URL da página inicial deve conter pelo menos 10 caracteres",
-        "streamUrlLength": "A URL de transmissão deve conter pelo menos 10 caracteres"
-      }
     }
   },
   "downloads": {

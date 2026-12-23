@@ -45,23 +45,6 @@ function setPodcastMediaSession(episode: EpisodeWithPodcast) {
   })
 }
 
-async function setRadioMediaSession(label: string, radioName: string) {
-  if (!navigator.mediaSession) return
-
-  navigator.mediaSession.metadata = new MediaMetadata({
-    title: radioName,
-    artist: label,
-    album: '',
-    artwork: [
-      {
-        src: '',
-        sizes: '',
-        type: '',
-      },
-    ],
-  })
-}
-
 function setPlaybackState(state: boolean | null) {
   if (!navigator.mediaSession) return
 
@@ -112,7 +95,6 @@ function setPodcastHandlers({ handleSeekAction }: SetPodcastHandlerParams) {
 export const manageMediaSession = {
   removeMediaSession,
   setMediaSession,
-  setRadioMediaSession,
   setPodcastMediaSession,
   setPlaybackState,
   setHandlers,

@@ -31,20 +31,17 @@ import {
 } from '@/store/player.store'
 import { LoopState } from '@/types/playerContext'
 import { EpisodeWithPodcast } from '@/types/responses/podcasts'
-import { Radio } from '@/types/responses/radios'
 import { ISong } from '@/types/responses/song'
 import { manageMediaSession } from '@/utils/setMediaSession'
 
 interface PlayerControlsProps {
   song: ISong
-  radio: Radio
   podcast: EpisodeWithPodcast
   audioRef: RefObject<HTMLAudioElement>
 }
 
 export function PlayerControls({
   song,
-  radio,
   podcast,
   audioRef,
 }: PlayerControlsProps) {
@@ -111,7 +108,7 @@ export function PlayerControls({
   const repeatTooltip = repeatTooltips[loopState]
 
   const cannotGotoNextSong = !hasNext && loopState !== LoopState.All
-  const disableButtons = !song && !radio && !podcast
+  const disableButtons = !song && !podcast
 
   return (
     <div className="flex w-full gap-1 justify-center items-center mb-1">
@@ -155,7 +152,7 @@ export function PlayerControls({
 
       <PlayerButton
         variant="default"
-        disabled={!song && !radio && !isPodcast}
+        disabled={!song && !isPodcast}
         onClick={togglePlayPause}
         data-testid={`player-button-${isPlaying ? 'pause' : 'play'}`}
         tooltip={playTooltip}

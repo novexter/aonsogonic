@@ -15,7 +15,6 @@
     "albums": "Albumok",
     "favorites": "Kedvencek",
     "playlists": "Lejátszási listák",
-    "radios": "Rádiók",
     "podcasts": "Podcastok",
     "genres": "Műfajok",
     "emptyPlaylist": "Még nincsenek lejátszási listák"
@@ -421,7 +420,6 @@
   },
   "player": {
     "noSongPlaying": "Most nem szól semmi",
-    "noRadioPlaying": "Most nem szól rádió",
     "tooltips": {
       "shuffle": {
         "enable": "Keverés bekapcsolása",
@@ -469,58 +467,6 @@
     "goto": {
       "episode": "Ugrás az epizódra",
       "podcast": "Ugrás a podcasthez"
-    }
-  },
-  "radios": {
-    "label": "Rádió",
-    "addRadio": "Rádió hozzáadása",
-    "table": {
-      "name": "Név",
-      "homepage": "Kezdőoldal URL",
-      "stream": "Lejátszási URL",
-      "actions": {
-        "edit": "Rádió szerkesztése",
-        "delete": "Rádió törlése"
-      },
-      "playTooltip": "{{name}} rádió lejátszása",
-      "pauseTooltip": "{{name}} rádió szüneteltetése"
-    },
-    "empty": {
-      "title": "Nincsenek rádióid!",
-      "info": "Kattints, hogy hozzáadd az első rádióállomásod."
-    },
-    "error": "Nem lehet lejátszani a rádiót, nézd meg a lejátszási URL-t!",
-    "form": {
-      "create": {
-        "title": "Rádió hozzáadása",
-        "button": "Mentés",
-        "toast": {
-          "success": "Rádió sikeresen létrehozva!",
-          "error": "Rádió létrehozása sikertelen!"
-        }
-      },
-      "edit": {
-        "title": "Rádió szerkesztése",
-        "button": "Frissítés",
-        "toast": {
-          "success": "Rádió frissítése sikeres!",
-          "error": "A rádiót nem sikerült frissíteni!"
-        }
-      },
-      "delete": {
-        "title": "Biztos, hogy törölni akarod ezt a rádióállomást?",
-        "description": "Ezt a műveletet nem lehet visszavonni.",
-        "toast": {
-          "success": "Rádió sikeresen eltávolítva!",
-          "error": "A rádiót nem sikerült eltávolítani!"
-        }
-      },
-      "validations": {
-        "name": "A rádió neve legalább 3 karakter legyen.",
-        "url": "Kérlek adj meg helyes URL-t.",
-        "homepageUrlLength": "A kezdőoldal URL-je legalább 10 karakter legyen",
-        "streamUrlLength": "A lejátszási URL legalább 10 karakter kell, hogy legyen"
-      }
     }
   },
   "time": {

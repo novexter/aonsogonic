@@ -14,7 +14,6 @@
     "songs": "Şarkılar",
     "albums": "Albümler",
     "playlists": "Çalma Listeleri",
-    "radios": "Radyo İstasyonları",
     "podcasts": "Podcastler",
     "emptyPlaylist": "Henüz çalma listesi oluşturulmadı",
     "genres": "Türler"
@@ -405,7 +404,6 @@
   },
   "player": {
     "noSongPlaying": "Çalan şarkı yok",
-    "noRadioPlaying": "Çalan radyo yok",
     "tooltips": {
       "shuffle": {
         "enable": "Karışık çalmayı aç",
@@ -453,58 +451,6 @@
     "goto": {
       "episode": "Bölüme git",
       "podcast": "Podcast'e git"
-    }
-  },
-  "radios": {
-    "label": "Radyo",
-    "addRadio": "Radyo Ekle",
-    "table": {
-      "name": "İsim",
-      "homepage": "Ana Sayfa URL'si",
-      "stream": "Yayın URL'si",
-      "actions": {
-        "edit": "Radyoyu düzenle",
-        "delete": "Radyoyu sil"
-      },
-      "playTooltip": "{{name}} radyosunu çal",
-      "pauseTooltip": "{{name}} radyosunu duraklat"
-    },
-    "empty": {
-      "title": "Hiç radyonuz yok!",
-      "info": "İlk radyo istasyonunuzu eklemek için tıklayın."
-    },
-    "error": "Radyo çalınamıyor, Yayın URL'sini kontrol edin!",
-    "form": {
-      "create": {
-        "title": "Radyo Ekle",
-        "button": "Kaydet",
-        "toast": {
-          "success": "Radyo başarıyla oluşturuldu!",
-          "error": "Radyo oluşturulamadı!"
-        }
-      },
-      "edit": {
-        "title": "Radyoyu Düzenle",
-        "button": "Güncelle",
-        "toast": {
-          "success": "Radyo başarıyla güncellendi!",
-          "error": "Radyo güncellenemedi!"
-        }
-      },
-      "delete": {
-        "title": "Bu radyo istasyonunu silmek istediğinizden emin misiniz?",
-        "description": "Bu işlem geri alınamaz.",
-        "toast": {
-          "success": "Radyo başarıyla kaldırıldı!",
-          "error": "Radyo kaldırılamadı!"
-        }
-      },
-      "validations": {
-        "name": "Radyo adı en az 3 karakter olmalıdır.",
-        "url": "Lütfen geçerli bir URL sağlayın.",
-        "homepageUrlLength": "Ana Sayfa URL'si en az 10 karakter olmalıdır",
-        "streamUrlLength": "Yayın URL'si en az 10 karakter olmalıdır"
-      }
     }
   },
   "time": {

@@ -15,7 +15,6 @@
     "albums": "Álbuns",
     "favorites": "Favoritos",
     "playlists": "Playlists",
-    "radios": "Rádios",
     "podcasts": "Podcasts",
     "emptyPlaylist": "Nenhuma playlist criada ainda",
     "genres": "Gêneros"
@@ -417,7 +416,6 @@
   },
   "player": {
     "noSongPlaying": "Nenhuma música tocando",
-    "noRadioPlaying": "Nenhum rádio tocando",
     "tooltips": {
       "shuffle": {
         "enable": "Ativar aleatório",
@@ -465,58 +463,6 @@
     "goto": {
       "episode": "Ir para o episódio",
       "podcast": "Ir para o podcast"
-    }
-  },
-  "radios": {
-    "label": "Rádio",
-    "addRadio": "Adicionar Rádio",
-    "table": {
-      "name": "Nome",
-      "homepage": "URL da página inicial",
-      "stream": "URL de transmissão",
-      "actions": {
-        "edit": "Editar rádio",
-        "delete": "Excluir rádio"
-      },
-      "playTooltip": "Tocar rádio {{name}}",
-      "pauseTooltip": "Pausar rádio {{name}}"
-    },
-    "empty": {
-      "title": "Nenhuma rádio disponível!",
-      "info": "Você ainda não configurou nenhuma rádio."
-    },
-    "error": "Não foi possível reproduzir a Rádio, verifique o URL de Transmissão!",
-    "form": {
-      "create": {
-        "title": "Adicionar Rádio",
-        "button": "Salvar",
-        "toast": {
-          "success": "Rádio criado com sucesso!",
-          "error": "Falha ao criar este rádio!"
-        }
-      },
-      "edit": {
-        "title": "Editar Rádio",
-        "button": "Atualizar",
-        "toast": {
-          "success": "Rádio atualizado com sucesso!",
-          "error": "Falha ao atualizar este rádio!"
-        }
-      },
-      "delete": {
-        "title": "Você tem certeza de que deseja excluir este rádio?",
-        "description": "Essa ação não poderá ser desfeita.",
-        "toast": {
-          "success": "Rádio excluído com sucesso!",
-          "error": "Falha ao excluir este rádio!"
-        }
-      },
-      "validations": {
-        "name": "O nome do rádio deve conter pelo menos 3 caracteres.",
-        "url": "Por favor, forneça uma URL válida.",
-        "homepageUrlLength": "A URL da página inicial deve conter pelo menos 10 caracteres",
-        "streamUrlLength": "A URL de transmissão deve conter pelo menos 10 caracteres"
-      }
     }
   },
   "time": {
