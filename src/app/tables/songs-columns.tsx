@@ -1,4 +1,4 @@
-import { ClockIcon, HeartIcon } from 'lucide-react'
+import { ClockIcon, HeartIcon, Star } from 'lucide-react'
 import { memo } from 'react'
 
 import { ArtistLink, ArtistsLinks } from '@/app/components/song/artist-link'
@@ -6,6 +6,7 @@ import { SongQualityBadge } from '@/app/components/song/quality-badge'
 import { TableAlbumName } from '@/app/components/table/album-name'
 import PlaySongButton from '@/app/components/table/play-button'
 import { SongTableActions } from '@/app/components/table/song-actions'
+import { SongRating } from '@/app/components/table/song-rating'
 import { TableSongTitle } from '@/app/components/table/song-title'
 import { DataTableColumnHeader } from '@/app/components/ui/data-table-column-header'
 import { SimpleTooltip } from '@/app/components/ui/simple-tooltip'
@@ -22,6 +23,7 @@ const MemoSongQualityBadge = memo(SongQualityBadge)
 const MemoPlaySongButton = memo(PlaySongButton)
 const MemoTableSongTitle = memo(TableSongTitle)
 const MemoSongTableActions = memo(SongTableActions)
+const MemoSongRating = memo(SongRating)
 const MemoDataTableColumnHeader = memo(
   DataTableColumnHeader,
 ) as typeof DataTableColumnHeader
@@ -240,6 +242,28 @@ export function songsColumns(): ColumnDefType<ISong>[] {
       cell: ({ row }) => {
         return <MemoSongQualityBadge song={row.original} />
       },
+    },
+    {
+      id: 'rating',
+      accessorKey: 'userRating',
+      style: {
+        width: 120,
+        minWidth: 120,
+        maxWidth: 120,
+      },
+      header: () => (
+        <MemoSimpleTooltip text={i18n.t('table.columns.rating')}>
+          <div className="w-full flex justify-center">
+            <Star className="h-4 w-4" />
+          </div>
+        </MemoSimpleTooltip>
+      ),
+      cell: ({ row }) => (
+        <MemoSongRating
+          songId={row.original.id}
+          rating={row.original.userRating}
+        />
+      ),
     },
     {
       id: 'select',

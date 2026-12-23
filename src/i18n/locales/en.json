@@ -330,6 +330,7 @@
       "codec": "Codec",
       "path": "Path",
       "favorite": "Favorite",
+      "rating": "Rating",
       "recordLabel": "Record label",
       "discNumber": "Disc number",
       "trackGain": "Track gain",
@@ -345,6 +346,11 @@
       "pause": "Pause {{title}} by {{artist}}"
     },
     "lastPlayed": "{{date}} ago",
+    "rating": {
+      "current": "Current rating: {{rating}} out of 5",
+      "set": "Set rating to {{rating}} out of 5",
+      "saveError": "Could not save this rating to the server."
+    },
     "pagination": {
       "rowsPerPage": "Rows per page",
       "currentPage": "Page {{currentPage}} of {{totalPages}}",

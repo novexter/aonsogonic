@@ -11,6 +11,7 @@ export type ColumnFilter =
   | 'bpm'
   | 'bitRate'
   | 'contentType'
+  | 'rating'
   | 'starred'
   | 'select'
   | 'remove'
