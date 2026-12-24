@@ -1,6 +1,7 @@
 import { albums } from './albums'
 import { artists } from './artists'
 import { genres } from './genres'
+import { folders } from './folders'
 import { library } from './library'
 import { lyrics } from './lyrics'
 import { ping } from './ping'
@@ -15,6 +16,7 @@ export const subsonic = {
   albums,
   artists,
   genres,
+  folders,
   library,
   ping,
   playlists,

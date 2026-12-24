@@ -17,7 +17,12 @@
     "playlists": "Playlists",
     "podcasts": "Podcasts",
     "genres": "Genres",
+    "folders": "Folders",
     "emptyPlaylist": "No playlists created yet"
+  },
+  "folders": {
+    "empty": "This folder is empty",
+    "back": "Back"
   },
   "menu": {
     "language": "Language",

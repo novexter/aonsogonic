@@ -11,6 +11,7 @@ const LIBRARY = {
   PODCASTS: '/library/podcasts',
   EPISODES: '/library/episodes',
   GENRES: '/library/genres',
+  FOLDERS: '/library/folders',
 }
 
 const ARTIST = {
@@ -72,6 +73,11 @@ const GENRE = {
   PATH: `${LIBRARY.GENRES}/:genreName`,
 }
 
+const FOLDER = {
+  PAGE: (folderId: string) => `${LIBRARY.FOLDERS}/${folderId}`,
+  PATH: `${LIBRARY.FOLDERS}/:folderId`,
+}
+
 const SERVER_CONFIG = '/server-config'
 
 export const ROUTES = {
@@ -85,5 +91,6 @@ export const ROUTES = {
   PODCASTS,
   EPISODES,
   GENRE,
+  FOLDER,
   SERVER_CONFIG,
 }

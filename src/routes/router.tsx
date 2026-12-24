@@ -40,6 +40,7 @@ const SongList = lazy(() => import('@/app/pages/songs/songlist'))
 const Home = lazy(() => import('@/app/pages/home'))
 const GenresList = lazy(() => import('@/app/pages/genres/list'))
 const GenrePage = lazy(() => import('@/app/pages/genres/genre'))
+const FoldersPage = lazy(() => import('@/app/pages/folders/list'))
 
 const PodcastsList = lazy(() => import('@/app/pages/podcasts/list'))
 const Podcast = lazy(() => import('@/app/pages/podcasts/podcast'))
@@ -122,6 +123,26 @@ export const router = createHashRouter([
         element: (
           <Suspense fallback={<GenresFallback />}>
             <GenresList />
+          </Suspense>
+        ),
+      },
+      {
+        id: 'folders',
+        path: ROUTES.LIBRARY.FOLDERS,
+        errorElement: <ErrorPage />,
+        element: (
+          <Suspense fallback={<SongListFallback />}>
+            <FoldersPage />
+          </Suspense>
+        ),
+      },
+      {
+        id: 'folder',
+        path: ROUTES.FOLDER.PATH,
+        errorElement: <ErrorPage />,
+        element: (
+          <Suspense fallback={<SongListFallback />}>
+            <FoldersPage />
           </Suspense>
         ),
       },

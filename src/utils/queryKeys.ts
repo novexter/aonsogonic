@@ -52,6 +52,11 @@ const podcast = {
   one: 'get-podcast',
 }
 
+const folder = {
+  root: 'get-folder-root',
+  directory: 'get-folder-directory',
+}
+
 const episode = {
   all: 'get-podcast-episodes',
   one: 'get-episode',
@@ -68,5 +73,6 @@ export const queryKeys = {
   genre,
   update,
   podcast,
+  folder,
   episode,
 }
